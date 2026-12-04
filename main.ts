@@ -491,7 +491,7 @@ function solvePuzzle(puz: Puzzle): Int8Array {
   work = 0;
   nodes = 0;
   budgetHit = false;
-  workLimit = 4000000 + 20000 * puz.W * puz.H;
+  workLimit = 2000000 + 10000 * puz.W * puz.H;
   nodeLimit = 50000;
   lineCache.clear();
   countCache.clear();
